@@ -12,6 +12,7 @@ Der Startscreen hat zwei Unterschiedliche States:
 * Spieler kann das Spiel starten (CTA).
 * Spieler kann das Set und die Spieler bearbeiten. (Verlinkung auf Explore / Players) 
 
+![](https://i.imgur.com/jysi9OS.png)
 ![](https://i.imgur.com/tjCSV7s.png)
 
 ### Team
